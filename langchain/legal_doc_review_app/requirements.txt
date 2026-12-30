@@ -1,0 +1,9 @@
+streamlit>=1.36.0
+pypdf>=4.0.0
+langchain>=0.2.12
+langchain-community>=0.2.12
+langchain-core>=0.2.28
+langchain-text-splitters>=0.2.2
+langchain-google-genai>=1.0.10
+faiss-cpu>=1.8.0.post1
+python-dotenv>=1.0.1

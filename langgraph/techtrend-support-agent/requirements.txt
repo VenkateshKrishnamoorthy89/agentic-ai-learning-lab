@@ -1,0 +1,10 @@
+langgraph==0.4.2
+typing-extensions==4.12.2
+langgraph-cli==0.2.8
+
+streamlit==1.37.1
+pydantic==2.8.2
+python-dotenv==1.0.1
+
+# Optional (only if you want real LLM calls; mock works without these)
+openai==1.40.6
