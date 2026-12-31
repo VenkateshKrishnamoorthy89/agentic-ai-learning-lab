@@ -2,6 +2,14 @@
 
 Eight Python applications for document analysis, customer support, research, content operations, and engineering review. Each application has its own requirements and a Streamlit interface.
 
+## Start here
+
+- [TechTrend Support Agent](langgraph/techtrend-support-agent/README.md) — see LangGraph orchestration and SQLite conversation state using the default mock mode.
+- [Competitive Analysis Agent](llamaindex/competitive_analysis_agentic_rag/README.md) — explore agentic retrieval, a vector index and supporting sources with authorized data and a Cohere key.
+- [Feedback Analysis and Ticketing](multi-agent-app/feedback-multiagent-app/README.md) — follow multi-agent processing, a synthetic input generator, rule-based fallback and human review.
+
+## Application catalog
+
 | Application | Business use case | Stack |
 | --- | --- | --- |
 | [Legal Document Review](langchain/legal_doc_review_app/README.md) | Search contract clauses and summarize PDFs | LangChain, Gemini, FAISS |
